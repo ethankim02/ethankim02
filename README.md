@@ -15,11 +15,11 @@ I build data and decision-support systems for supply chain, logistics, manufactu
 
 | Project | What it is | Status |
 |---|---|---|
-| [**freight-lane-delay-sim**](https://github.com/ethankim02/freight-lane-delay-sim) | US DOT BTS freight lane delay analysis & safety-stock vs. freight-cost tradeoff simulator (Python, DuckDB/SQL, Streamlit) | Active build |
-| [**fab-spares-opt**](https://github.com/ethankim02/fab-spares-opt) | Spare-parts inventory & reorder optimization under equipment downtime, lead-time uncertainty, and line-down cost | Active build |
-| [**ops-sql-eval-agent**](https://github.com/ethankim02/ops-sql-eval-agent) | Natural-language-to-SQL agent with an automated accuracy & error evaluation pipeline for operational logs/CSVs | Active build |
-| [**rvdss-forecast**](https://github.com/ethankim02/rvdss-forecast) | Time-series forecasting work (fork of [ai4castinghub/rvdss-forecast](https://github.com/ai4castinghub/rvdss-forecast)) | Fork |
+| [**x402-treasury**](https://github.com/ethankim02/x402-treasury) | Programmable treasury and spending controls for autonomous AI agents paying over x402: policy engine, double-entry ledger, reconciliation (TypeScript, Fastify, Postgres) | Working, CI-tested |
 | [**eventstream-analytics**](https://github.com/ethankim02/eventstream-analytics) | Event-stream funnel, cohort, and product analytics in Python, SQL, and DuckDB | Complete |
+| [**Veilance**](https://github.com/ethankim02/Veilance) | Privacy-preserving supply-chain provenance on Midnight using zero-knowledge proofs | Team project |
+
+In progress (private until finished): spare-parts inventory optimization for semiconductor fabs, freight-lane delay simulation, drone delivery fleet dispatch, and a natural-language-to-SQL evaluation agent for operations data.
 
 ## Focus Areas
 
