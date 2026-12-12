@@ -19,7 +19,7 @@ I build data and decision-support systems for supply chain, logistics, manufactu
 | [**eventstream-analytics**](https://github.com/ethankim02/eventstream-analytics) | Event-stream funnel, cohort, and product analytics in Python, SQL, and DuckDB | Complete |
 | [**Veilance**](https://github.com/ethankim02/Veilance) | Privacy-preserving supply-chain provenance on Midnight using zero-knowledge proofs | Team project |
 
-In progress (private until finished): spare-parts inventory optimization for semiconductor fabs, freight-lane delay analysis on real e-commerce shipments, drone delivery fleet dispatch, drone-fleet fault detection and predictive maintenance, influenza forecasting for Canada with Google Trends, and a natural-language-to-SQL evaluation agent for operations data.
+In progress (private until finished): spare-parts inventory optimization for semiconductor fabs, freight-lane delay analysis on real e-commerce shipments, drone delivery fleet dispatch, drone-fleet fault detection and predictive maintenance, and a natural-language-to-SQL evaluation agent for operations data.
 
 ## Focus Areas
 
