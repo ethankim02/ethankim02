@@ -30,8 +30,8 @@ In progress (private until finished): spare-parts inventory optimization for sem
 
 ## Technical Toolkit
 
-**Languages:** Python · SQL · R
-**Data:** DuckDB · Pandas · NumPy
-**ML:** Scikit-learn · PyTorch
-**Optimization & Apps:** Operations Research / Optimization · Streamlit
-**Workflow:** Git · GitHub
+- **Languages:** Python · SQL · TypeScript · R
+- **Data:** DuckDB · PostgreSQL · Pandas · NumPy
+- **ML:** Scikit-learn · PyTorch
+- **Optimization & Apps:** Operations Research / Optimization · Streamlit · Fastify
+- **Workflow:** Git · GitHub Actions CI · Docker
