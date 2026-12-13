@@ -4,7 +4,7 @@
 
 I build decision-support systems for drone fleets, defense logistics, and manufacturing operations: fleet dispatch, fault detection and predictive maintenance, and spare-parts planning, taken from operational data through optimization to tested results.
 
-[LinkedIn](https://www.linkedin.com/in/ethan-kim-806b90374) · Seoul, South Korea
+[LinkedIn](https://www.linkedin.com/in/ethan-kim-806b90374) · United States
 
 ## Background
 
