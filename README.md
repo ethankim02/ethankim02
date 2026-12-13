@@ -22,7 +22,7 @@ I build data and decision-support systems for supply chain, logistics, manufactu
 | [**fab-spares-opt**](https://github.com/ethankim02/fab-spares-opt) | Spare-parts inventory and reorder optimization for semiconductor fabs under downtime, lead-time uncertainty, and line-down cost (Python, OR/simulation) | Working, CI-tested |
 | [**drone-fleet-dispatch**](https://github.com/ethankim02/drone-fleet-dispatch) | Drone delivery fleet dispatch: discrete-event simulator, CP-SAT rolling dispatch, CMU ALFA real-flight checks (Python, OR-Tools) | Working, CI-tested |
 | [**flightline**](https://github.com/ethankim02/flightline) | Drone fleet fault detection and predictive maintenance from autopilot telemetry, with a real-flight check (Python) | Working, CI-tested |
-| [**ops-sql-eval-agent**](https://github.com/ethankim02/ops-sql-eval-agent) | Natural-language-to-SQL agent with an automated accuracy and error evaluation pipeline for operational logs (Python, SQL, LLM evals) | Working, CI-tested |
+| [**ops-sql-eval-agent**](https://github.com/ethankim02/ops-sql-eval-agent) | Natural-language-to-SQL agent with an automated accuracy and error evaluation pipeline for operational logs (Python, SQL, LLM evals) | Evaluation pipeline complete; accuracy results pending |
 
 ## Focus Areas
 
