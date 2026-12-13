@@ -1,8 +1,8 @@
 # Ethan Kim
 
-**Industrial Engineering & Applied Statistics @ Yonsei University** · Drone & Defense Operations · Supply Chain Optimization · Applied ML
+**Industrial Engineering & Applied Statistics @ Yonsei University** · Operations & Supply Chain · Optimization · Data Analytics / Applied ML
 
-I build decision-support systems for drone fleets, defense logistics, and manufacturing operations: fleet dispatch, fault detection and predictive maintenance, and spare-parts planning, taken from operational data through optimization to tested results.
+I build data and decision-support systems for real-world operations, taking them from raw operational data through analysis, optimization, and simulation to tested results. Recent work covers drone fleet dispatch and predictive maintenance, semiconductor spare-parts planning, and delivery-delay analysis on real shipment data.
 
 [LinkedIn](https://www.linkedin.com/in/ethan-kim-806b90374) · United States
 
@@ -28,10 +28,10 @@ I build decision-support systems for drone fleets, defense logistics, and manufa
 
 ## Focus Areas
 
-- Drone Fleet Operations: dispatch, fault detection, predictive maintenance
-- Defense & Manufacturing Logistics: spare parts and inventory under downtime
-- Supply Chain Optimization & Simulation
+- Supply Chain, Logistics & Inventory Optimization
+- Manufacturing, Defense & Drone Fleet Operations
 - Data Analytics / Applied ML
+- Simulation & Decision Support
 - Forward-Deployed & Operational AI Systems
 
 ## Technical Toolkit
