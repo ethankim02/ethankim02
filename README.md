@@ -4,6 +4,8 @@
 
 I build decision-support systems for drone fleets, defense logistics, and manufacturing operations: fleet dispatch, fault detection and predictive maintenance, and spare-parts planning, taken from operational data through optimization to tested results.
 
+[LinkedIn](https://www.linkedin.com/in/ethan-kim-806b90374) · Seoul, South Korea
+
 ## Background
 
 - **EHS Data Analyst Intern, Samsung Austin Semiconductor** (May 2026 – Aug 2026) — analyzed environmental, health & safety operational data in a semiconductor manufacturing environment
