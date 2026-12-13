@@ -18,8 +18,11 @@ I build data and decision-support systems for supply chain, logistics, manufactu
 | [**x402-treasury**](https://github.com/ethankim02/x402-treasury) | Programmable treasury and spending controls for autonomous AI agents paying over x402: policy engine, double-entry ledger, reconciliation (TypeScript, Fastify, Postgres) | Working, CI-tested |
 | [**eventstream-analytics**](https://github.com/ethankim02/eventstream-analytics) | Event-stream funnel, cohort, and product analytics in Python, SQL, and DuckDB | Complete |
 | [**Veilance**](https://github.com/ethankim02/Veilance) | Privacy-preserving supply-chain provenance on Midnight using zero-knowledge proofs | Team project |
-
-In progress (private until finished): spare-parts inventory optimization for semiconductor fabs, freight-lane delay analysis on real e-commerce shipments, drone delivery fleet dispatch, drone-fleet fault detection and predictive maintenance, and a natural-language-to-SQL evaluation agent for operations data.
+| [**freight-lane-delay-sim**](https://github.com/ethankim02/freight-lane-delay-sim) | Lane-level delivery delay analysis on 94.5k real Olist e-commerce shipments: delay decomposition, promise-date rules, safety stock vs. freight cost (Python, DuckDB/SQL, Streamlit) | Working, CI-tested |
+| [**fab-spares-opt**](https://github.com/ethankim02/fab-spares-opt) | Spare-parts inventory and reorder optimization for semiconductor fabs under downtime, lead-time uncertainty, and line-down cost (Python, OR/simulation) | Working, CI-tested |
+| [**drone-fleet-dispatch**](https://github.com/ethankim02/drone-fleet-dispatch) | Drone delivery fleet dispatch: discrete-event simulator, CP-SAT rolling dispatch, CMU ALFA real-flight checks (Python, OR-Tools) | Working, CI-tested |
+| [**flightline**](https://github.com/ethankim02/flightline) | Drone fleet fault detection and predictive maintenance from autopilot telemetry, with a real-flight check (Python) | Working, CI-tested |
+| [**ops-sql-eval-agent**](https://github.com/ethankim02/ops-sql-eval-agent) | Natural-language-to-SQL agent with an automated accuracy and error evaluation pipeline for operational logs (Python, SQL, LLM evals) | Working, CI-tested |
 
 ## Focus Areas
 
